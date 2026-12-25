@@ -25,6 +25,8 @@
 
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -2528,7 +2530,8 @@ body {
   background: transparent;
   border: 0;
   border-radius: 0;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, .3);
+  box-shadow: none;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .35));
 }
 
 .site-footer .footer-brand img,
@@ -3280,6 +3283,7 @@ body {
 body,
 button,
 input,
+select,
 textarea {
   font-family: var(--sans);
 }
@@ -4184,11 +4188,13 @@ h2 {
     display: flex;
     align-items: center;
     padding: 0.75rem 0.25rem;
-    font-size: 1.05rem;
-    font-weight: 500;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    font-weight: 400;
     color: var(--ink);
     border-bottom: 1px solid var(--line);
-    letter-spacing: 0.04em;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
     touch-action: manipulation;
   }
 
@@ -4538,8 +4544,9 @@ h2 {
   }
 
   .about-story blockquote {
-    font-size: 1.1rem;
-    line-height: 1.45;
+    font-family: var(--serif);
+    font-size: clamp(1.35rem, 5.2vw, 1.75rem);
+    line-height: 1.15;
     padding-left: 1.1rem;
     margin: 1.25rem 0;
     border-left: 2px solid var(--gold);
@@ -4997,7 +5004,7 @@ h2 {
   .carousel-pause {
     min-height: 36px !important;
     padding: 0.3rem 0.4rem !important;
-    font-size: 0.85rem !important;
+    font-size: .64rem !important;
   }
 
   /* Service Highlight Strip */
